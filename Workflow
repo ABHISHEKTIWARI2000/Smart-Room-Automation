@@ -1,0 +1,1 @@
+Read sensors → Check Manual Mode → Motion Check → Humidity Threshold → Fan Control / Alarm
